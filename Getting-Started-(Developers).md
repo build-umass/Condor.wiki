@@ -8,4 +8,6 @@ Setting up the local environment:
 3. Install dependencies - `npm install`, `npm install gatsby-cli --save`
 4. Display content - `gatsby develop`
 5. Prepping for build `node -v`
+6. You can now view gatsby-starter-default in the browser - `http://localhost:8000/`
+7. View GraphiQL, an in-browser IDE, to explore your site's data and schema - `http://localhost:8000/___graphql`
 
